@@ -1,4 +1,6 @@
-Documenting commands I used for fixing paths.
+## Documenting commands I used for fixing paths.
+
+Starting with:
 
 ```
 $ oTool -L libfreenect.dylib
@@ -29,3 +31,7 @@ libfreenect.dylib:
 ```
 
 So far nothing is complaining about `libfreenect.0.5.dylib` or `/usr/lib/libSystem.B.dylib` so not changing those until I hear of any bugs?
+
+Some links:
+* http://qin.laya.com/tech_coding_help/dylib_linking.html
+* http://thecourtsofchaos.com/2013/09/16/how-to-copy-and-relink-binaries-on-osx/
