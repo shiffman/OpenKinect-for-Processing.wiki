@@ -13,6 +13,8 @@ libfreenect.dylib:
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1213.0.0)
 ```
 
+So now I want to look up `libusb-1.0.0.dylib` in the same directory as `libfreenect.dylib`
+
 ```
 $ install_name_tool -change /usr/local/lib/libusb-1.0.0.dylib @loaderpath/libusb-1.0.0.dylib libfreenect.dylib
 ```
