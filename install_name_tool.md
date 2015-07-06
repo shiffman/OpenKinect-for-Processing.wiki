@@ -13,7 +13,7 @@ libfreenect.dylib:
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1213.0.0)
 ```
 
-So now I want to look up `libusb-1.0.0.dylib` in the same directory as `libfreenect.dylib`
+So now I want to look up `libusb-1.0.0.dylib` in the same directory as `libfreenect.dylib`.  `install_name_tool` will take care of this.  `@loader_path` refers to the path where the path where the first native library was loaded.
 
 ```
 $ install_name_tool -change /usr/local/lib/libusb-1.0.0.dylib @loaderpath/libusb-1.0.0.dylib libfreenect.dylib
