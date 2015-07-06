@@ -1,4 +1,4 @@
-## Documenting commands I used for fixing paths.
+### Documenting commands I used for fixing paths
 
 Starting with:
 
